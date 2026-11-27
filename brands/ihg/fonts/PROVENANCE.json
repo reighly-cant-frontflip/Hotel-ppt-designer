@@ -1,0 +1,29 @@
+{
+  "downloaded": "2026-11-25",
+  "files": [
+    {
+      "file": "inter/Inter-Regular.ttf",
+      "url": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip#extras/ttf/Inter-Regular.ttf",
+      "revision": "v4.1",
+      "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+    },
+    {
+      "file": "inter/OFL.txt",
+      "url": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip#LICENSE.txt",
+      "revision": "v4.1",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "file": "archivoexpanded/ArchivoExpanded-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/Omnibus-Type/Archivo/211127690e8ff106c36c935f7e5e697114cff103/fonts/ttf/ArchivoExpanded-Regular.ttf",
+      "revision": "211127690e8ff106c36c935f7e5e697114cff103",
+      "sha256": "584e85aaf408bb7e169fac8a97d6870e48afd0c0e44d08756c4ac8c76f79f6ce"
+    },
+    {
+      "file": "archivoexpanded/OFL.txt",
+      "url": "https://raw.githubusercontent.com/Omnibus-Type/Archivo/211127690e8ff106c36c935f7e5e697114cff103/OFL.txt",
+      "revision": "211127690e8ff106c36c935f7e5e697114cff103",
+      "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "designSha256": "2576ed7a09ef11811994e947c0a704256842fa5edf4fec8098ab5735c76c0463",
+  "draft": false,
+  "files": {
+    "README.md": "7253cebf42256ee3348fa881f6bd107bffbe9794d8b105bc14d045fc1f900c4b",
+    "accor.potx": "9d05d9246f11f00d1922392b0abff73d3fa07ad53e249b29182c91c751f83ad4",
+    "prompt-kit.md": "8eccf42661dc33f3d0327cb7910f5fa10c4bc21bf3ccdb4ef96859b33e5cd8f2",
+    "upload-claude-design/DESIGN.md": "2576ed7a09ef11811994e947c0a704256842fa5edf4fec8098ab5735c76c0463",
+    "upload-claude-design/SOURCES.md": "18f9ee2c2e1d3ec342b7d8ecda7700129c13b87ebc36a3333f2e01723ceddea7",
+    "upload-claude-design/fonts/PROVENANCE.json": "e43726eee8f473edd888f2a255843b32f8144e0536df15ce3c1a2e7aef9ec65c",
+    "upload-claude-design/fonts/montserrat/Montserrat-Regular.ttf": "3e8abe50c44c82e2242e97d1ec8c0d385c4890cdc50447bcdb8605c81a38cfb2",
+    "upload-claude-design/fonts/montserrat/OFL.txt": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+    "upload-claude-design/fonts/redhatdisplay/OFL.txt": "4f1417e27511207cd217656c964f1b0d8b0c4a30156a1a699cf16dc5eba0dff6",
+    "upload-claude-design/fonts/redhatdisplay/RedHatDisplay-Light.ttf": "99ed6ddec6954941f708b23d3ab6873cba9f3067a4d1153d98be31ff2472dcb5"
+  },
+  "fontCopyValidatorSha256": "7f426f6249f44f7142453cfc2ab447af3f6dd0f33fc1d339edd21069a620e4ce",
+  "fontEmbedding": "pending-powerpoint",
+  "generatorSha256": "8e551cba8ee4e49d8b270a4f55f0c4f6ab3f92291a029ef50e2183a6d0b99edc",
+  "modelSha256": "1aa4af8505e3326c9bc401a7324d2c18b1d8c39ca6e221a895eb6fd8845fc8f3",
+  "schemaVersion": 1
+}

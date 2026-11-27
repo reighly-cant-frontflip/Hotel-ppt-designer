@@ -1,0 +1,8 @@
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.ttf binary
+*.potx binary
+*.png binary
+# Keep original third-party license bytes, including upstream whitespace.
+**/OFL.txt -whitespace

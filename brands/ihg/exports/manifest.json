@@ -1,0 +1,21 @@
+{
+  "designSha256": "dab6afc8f19f846534da587dc6aa662ca8a9735a1a2eb36502d57103f1bdea9f",
+  "draft": false,
+  "files": {
+    "README.md": "b2dda8bbdee90901d0e637b145fdfc209552f7d2281ecad934e1032356ca36bb",
+    "ihg.potx": "c47e5973d2678276b22ea2928928b863362c40a3f7eeeb0c00ba97183bf98679",
+    "prompt-kit.md": "6e970fdf730ac177c3b0efa5bc25fa90efa77d2f5cd2b8f25be4a535b24ea91f",
+    "upload-claude-design/DESIGN.md": "dab6afc8f19f846534da587dc6aa662ca8a9735a1a2eb36502d57103f1bdea9f",
+    "upload-claude-design/SOURCES.md": "55802431117ebeeadc2f17787dcc06dd63fc69b3dcd8fbf5a222dd8260605dfa",
+    "upload-claude-design/fonts/PROVENANCE.json": "5c664ce1640966dfa1984221cda6dc7be5445f2cee9d1499e893f189958c6c5a",
+    "upload-claude-design/fonts/archivoexpanded/ArchivoExpanded-Regular.ttf": "584e85aaf408bb7e169fac8a97d6870e48afd0c0e44d08756c4ac8c76f79f6ce",
+    "upload-claude-design/fonts/archivoexpanded/OFL.txt": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+    "upload-claude-design/fonts/inter/Inter-Regular.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+    "upload-claude-design/fonts/inter/OFL.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+  },
+  "fontCopyValidatorSha256": "7f426f6249f44f7142453cfc2ab447af3f6dd0f33fc1d339edd21069a620e4ce",
+  "fontEmbedding": "pending-powerpoint",
+  "generatorSha256": "8e551cba8ee4e49d8b270a4f55f0c4f6ab3f92291a029ef50e2183a6d0b99edc",
+  "modelSha256": "1aa4af8505e3326c9bc401a7324d2c18b1d8c39ca6e221a895eb6fd8845fc8f3",
+  "schemaVersion": 1
+}

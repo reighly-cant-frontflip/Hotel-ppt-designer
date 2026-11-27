@@ -1,0 +1,33 @@
+{
+  "downloaded": "2026-10-21",
+  "files": [
+    {
+      "file": "montserrat/Montserrat-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/JulietaUla/Montserrat/555facfb2a18c72c3c0380f0d9c0f060453a9058/fonts/ttf/Montserrat-Regular.ttf",
+      "revision": "555facfb2a18c72c3c0380f0d9c0f060453a9058",
+      "blobSha": "3ef210ab1107142c0aa19cb916ae38a5f99e86ba",
+      "sha256": "3e8abe50c44c82e2242e97d1ec8c0d385c4890cdc50447bcdb8605c81a38cfb2"
+    },
+    {
+      "file": "montserrat/OFL.txt",
+      "url": "https://raw.githubusercontent.com/JulietaUla/Montserrat/555facfb2a18c72c3c0380f0d9c0f060453a9058/OFL.txt",
+      "revision": "555facfb2a18c72c3c0380f0d9c0f060453a9058",
+      "blobSha": "fe576a2ee1f96353b05d030c0b7620d525cc53a8",
+      "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+    },
+    {
+      "file": "redhatdisplay/OFL.txt",
+      "url": "https://raw.githubusercontent.com/RedHatOfficial/RedHatFont/6bb1048a6402b0076ea04f42951ec66263cd1437/OFL.txt",
+      "revision": "6bb1048a6402b0076ea04f42951ec66263cd1437",
+      "blobSha": "9e0e0c6b6ab30607ca07516f50fc2919f276419b",
+      "sha256": "4f1417e27511207cd217656c964f1b0d8b0c4a30156a1a699cf16dc5eba0dff6"
+    },
+    {
+      "file": "redhatdisplay/RedHatDisplay-Light.ttf",
+      "url": "https://raw.githubusercontent.com/RedHatOfficial/RedHatFont/6bb1048a6402b0076ea04f42951ec66263cd1437/fonts/Proportional/RedHatDisplay/ttf/RedHatDisplay-Light.ttf",
+      "revision": "6bb1048a6402b0076ea04f42951ec66263cd1437",
+      "blobSha": "57bedcb723555944c783f0d74ab241bbe38960f5",
+      "sha256": "99ed6ddec6954941f708b23d3ab6873cba9f3067a4d1153d98be31ff2472dcb5"
+    }
+  ]
+}

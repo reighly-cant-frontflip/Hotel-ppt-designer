@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+node_modules/
+/upload-*/
+# Font permissions are enforced by verifier_depot.py; gitignore cannot inspect OFL.txt.
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.eot
+!brands/*/fonts/*.ttf
+!brands/*/fonts/**/*.ttf
+!brands/*/exports/upload-claude-design/fonts/*.ttf
+!brands/*/exports/upload-claude-design/fonts/**/*.ttf
+!tests/fixtures/*/fonts/**/*.ttf
+logo/
+logos/
+brands/*/sources-brutes/

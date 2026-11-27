@@ -1,0 +1,20 @@
+{
+  "designSha256": "2a4bac66d5bc1323a0a2fe24767c926594eba0b1121519bfb75f5b764014d99f",
+  "draft": false,
+  "files": {
+    "README.md": "2213816d8b772f8e4f5a7ea0a9fcc9801d3f40194487560d042d47e33ce1a3b7",
+    "marriott.potx": "d74d5a85de899f60ab730c07d0f64e526fc51006f36750d6b264d79a4cda5636",
+    "prompt-kit.md": "bfb02a1c998bb41b2ae629b79ba65368cbb0817649bc6829369fd64a0b220da0",
+    "upload-claude-design/DESIGN.md": "2a4bac66d5bc1323a0a2fe24767c926594eba0b1121519bfb75f5b764014d99f",
+    "upload-claude-design/SOURCES.md": "1bd585f27d81c6067ee25db269e1e877f9f8a77bddebaa63f6f2b6d80d84412f",
+    "upload-claude-design/fonts/PROVENANCE.json": "25c0a7c0b5ab8627483d926bc6a297b37a6fd64cd404832c20bf86915df3b9ef",
+    "upload-claude-design/fonts/arimo/Arimo-Bold.ttf": "d7a8b187cf8444d4cfee102e8eae9e3043682fd5106d5d33ed677fe268a0e2ba",
+    "upload-claude-design/fonts/arimo/Arimo-Regular.ttf": "41b22bc8f0b51f932825d37bc55b5eb6ba67dfe599a626e4aff2b43b624f9f8c",
+    "upload-claude-design/fonts/arimo/OFL.txt": "c46fda6859efb80c0a3c1faa868908a3d2fcb26eb7fd9602d73bebeec21bca3a"
+  },
+  "fontCopyValidatorSha256": "7f426f6249f44f7142453cfc2ab447af3f6dd0f33fc1d339edd21069a620e4ce",
+  "fontEmbedding": "pending-powerpoint",
+  "generatorSha256": "8e551cba8ee4e49d8b270a4f55f0c4f6ab3f92291a029ef50e2183a6d0b99edc",
+  "modelSha256": "1aa4af8505e3326c9bc401a7324d2c18b1d8c39ca6e221a895eb6fd8845fc8f3",
+  "schemaVersion": 1
+}

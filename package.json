@@ -1,0 +1,12 @@
+{
+  "name": "hotel-ppt-designer",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Official DESIGN.md lint tooling only",
+  "scripts": {
+    "lint:design": "design.md lint brands/accor/DESIGN.md"
+  },
+  "devDependencies": {
+    "@google/design.md": "0.4.0"
+  }
+}

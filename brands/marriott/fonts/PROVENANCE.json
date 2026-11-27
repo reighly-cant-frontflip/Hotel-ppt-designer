@@ -1,0 +1,23 @@
+{
+  "downloaded": "2026-11-25",
+  "files": [
+    {
+      "file": "arimo/Arimo-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/googlefonts/arimo/4a6255f269916ae7ad3fc2706b0935e7621396b8/fonts/ttf/Arimo-Regular.ttf",
+      "revision": "4a6255f269916ae7ad3fc2706b0935e7621396b8",
+      "sha256": "41b22bc8f0b51f932825d37bc55b5eb6ba67dfe599a626e4aff2b43b624f9f8c"
+    },
+    {
+      "file": "arimo/Arimo-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/googlefonts/arimo/4a6255f269916ae7ad3fc2706b0935e7621396b8/fonts/ttf/Arimo-Bold.ttf",
+      "revision": "4a6255f269916ae7ad3fc2706b0935e7621396b8",
+      "sha256": "d7a8b187cf8444d4cfee102e8eae9e3043682fd5106d5d33ed677fe268a0e2ba"
+    },
+    {
+      "file": "arimo/OFL.txt",
+      "url": "https://raw.githubusercontent.com/googlefonts/arimo/4a6255f269916ae7ad3fc2706b0935e7621396b8/OFL.txt",
+      "revision": "4a6255f269916ae7ad3fc2706b0935e7621396b8",
+      "sha256": "c46fda6859efb80c0a3c1faa868908a3d2fcb26eb7fd9602d73bebeec21bca3a"
+    }
+  ]
+}

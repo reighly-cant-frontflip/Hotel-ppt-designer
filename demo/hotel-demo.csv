@@ -1,0 +1,4 @@
+hotel,period,scenario,rooms_available,rooms_sold,room_revenue_eur,fb_revenue_eur,fb_cost_eur,other_revenue_eur,total_revenue_eur,gop_eur
+Hôtel Démo,2026-09,actual,3000,2100,315000,100000,30000,35000,450000,135000
+Hôtel Démo,2026-09,budget,3000,2040,295800,95000,29450,39200,430000,124700
+Hôtel Démo,2025-09,n-1,3000,1980,277200,90000,28800,32800,400000,112000
