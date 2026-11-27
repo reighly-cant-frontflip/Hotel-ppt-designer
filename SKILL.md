@@ -1,5 +1,5 @@
 ---
-name: hotel-brand-design
+name: hotel-ppt-designer
 description: Produit des rapports et présentations PowerPoint au style d'un groupe hôtelier (Accor, Marriott, Hilton, IHG, Hyatt, groupes français…) à partir d'une bibliothèque de design systems non officiels (brands/) et de modèles de rapports communs (templates/rapports/ — rapport mensuel propriétaire, revue budgétaire, point GM, suivi de projet), et construit le design system d'un nouveau groupe à partir de son CSS public pour Claude Design. Utiliser ce skill DÈS QUE l'utilisateur demande un rapport, un deck, des slides ou un template « au style de » / « aux couleurs de » un hôtel ou un groupe hôtelier (ex. « fais un rapport mensuel propriétaire style Marriott », « prepare a monthly owner report in Hilton style »), veut ajouter un groupe, créer un DESIGN.md ou une charte pour Claude Design, ou demande comment déployer une charte dans Claude Design — même si les mots « design system » ou « Claude Design » ne sont pas prononcés.
 ---
 

@@ -12,7 +12,7 @@ Première version publique.
 
 ## Nom du skill accepté à l'import — 2026-11-26
 
-- Skill renommé `hotel-brand-design` : claude.ai refuse un nom de skill contenant « claude ».
+- Skill renommé `hotel-ppt-designer` : claude.ai refuse un nom de skill contenant « claude ».
 - `verifier_depot.py` contrôle le nom du skill (minuscules, chiffres, tirets ; ni « claude » ni « anthropic »).
 
 ## Dépôt en français et en anglais — 2026-11-26
